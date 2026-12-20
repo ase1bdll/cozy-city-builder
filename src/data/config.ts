@@ -1,0 +1,14 @@
+export const TILE = 48;
+export const MAP_W = 64;
+export const MAP_H = 64;
+export const REGION = 16;
+export const REGIONS_X = MAP_W / REGION;
+export const REGIONS_Y = MAP_H / REGION;
+export const START_REGIONS = [1 * REGIONS_X + 1, 1 * REGIONS_X + 2];
+export const START_MONEY = 7000;
+export const DAY_SECONDS = 60;
+export const SAVE_VERSION = 1;
+export const SEASONS = ['Весна', 'Лето', 'Осень', 'Зима'];
+export const DAYS_PER_SEASON = 12;
+export const regionPrice = (owned: number) => Math.round((1500 + owned * 900) / 50) * 50;
+export const CITY_CENTER = { x: 32, y: 24 };
